@@ -1,0 +1,71 @@
+body {
+    background-image: url(/images/background_image.jpg);
+    background-size: 100vw 66vw;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: row;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: white;
+}
+
+.header-text {
+    font-size: large;
+    font-weight: 700;
+}
+
+#empty {
+    display: flex;
+    width: 40vw;
+    height: 100vw;
+}
+
+
+#content {
+    display: flex;
+    flex-direction: column;
+    background-color: #D3D3D3;
+    width: 60vw;
+    height: auto;
+    padding: 5%;
+}
+
+#footer {
+    display: flex;
+    flex-direction: row;
+}
+
+
+.inputs {
+    flex: auto;
+    flex-direction: row;
+    outline: solid;
+}
+
+#leftForm {
+    flex: auto;
+    flex-direction: column;
+    outline: solid;
+}
+
+#rightForm {
+    flex: auto;
+    flex-direction: column;
+}
+
+
+#createAccount {
+    display: flex;
+    width: 10vw;
+}
+
+input:user-invalid {
+    border-color: red;
+}
