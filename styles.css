@@ -12,8 +12,10 @@ body {
 form {
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
     background-color: white;
+    height: 25%;
+    justify-content: center;
+    gap: 10%;
 }
 
 .header-text {
@@ -33,39 +35,42 @@ form {
     flex-direction: column;
     background-color: #D3D3D3;
     width: 60vw;
-    height: auto;
+    height: 100vw;
     padding: 5%;
 }
 
+#inputSection {
+	flex-direction: row;
+	display: flex;
+    height: 50%;
+	}
+
 #footer {
     display: flex;
-    flex-direction: row;
-}
-
-
-.inputs {
-    flex: auto;
-    flex-direction: row;
-    outline: solid;
+    flex-direction: column;
 }
 
 #leftForm {
-    flex: auto;
+	flex: auto;
     flex-direction: column;
-    outline: solid;
+    align-content: center;
 }
 
 #rightForm {
-    flex: auto;
+	flex: auto;
     flex-direction: column;
+    align-content: center;
 }
 
-
-#createAccount {
+.input {
     display: flex;
-    width: 10vw;
+    font-size: large;
+    font-weight: 400;
+    padding: 10px;
 }
+
 
 input:user-invalid {
     border-color: red;
 }
+
